@@ -1,0 +1,30 @@
+# vivado generated (projects are rebuilt from tcl under video/vivado)
+*.cache/
+*.runs/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+.Xil/
+*.jou
+*.log
+*.str
+*.pb
+webtalk*
+xsim.dir/
+*.wdb
+*.vcd
+build/
+
+# simulation outputs
+exposure_folded/sim/
+video/sim/out/
+
+# python / host tools
+__pycache__/
+*.pyc
+.venv/
+
+# editors
+.obsidian/
+*.swp
